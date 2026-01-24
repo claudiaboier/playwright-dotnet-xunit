@@ -25,5 +25,7 @@ jobs:
       uses: cakhanif/action-install-powershell@v1
     - name: Ensure browsers are installed
       run: pwsh ${{github.workspace}}/EaApplicationTest/bin/Debug/net10.0/playwright.ps1 install --with-deps
+    - name: Debug appsettings
+      run: ls -la bin/Debug/net*
     - name: Test
       run: dotnet test --no-build --verbosity normal
