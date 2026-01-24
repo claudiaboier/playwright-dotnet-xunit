@@ -1,3 +1,9 @@
+using System.Reflection;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace EaFramework.Config;
+
 public static class ConfigReader
 {
     public static TestSettings ReadConfig()
