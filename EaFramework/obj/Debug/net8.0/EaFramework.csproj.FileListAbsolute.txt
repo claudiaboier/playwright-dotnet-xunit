@@ -433,3 +433,4 @@ E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaFramework\obj\Debug\net8.0\r
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaFramework\obj\Debug\net8.0\EaFramework.pdb
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaFramework\obj\Debug\net8.0\EaFramework.genruntimeconfig.cache
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaFramework\obj\Debug\net8.0\ref\EaFramework.dll
+E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaFramework\obj\Debug\net8.0\EaFramework.sourcelink.json

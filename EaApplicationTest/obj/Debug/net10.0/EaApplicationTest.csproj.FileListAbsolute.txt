@@ -446,3 +446,4 @@ E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaApplicationTest\obj\Debug\ne
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaApplicationTest\obj\Debug\net10.0\EaApplicationTest.pdb
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaApplicationTest\obj\Debug\net10.0\EaApplicationTest.genruntimeconfig.cache
 E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaApplicationTest\obj\Debug\net10.0\ref\EaApplicationTest.dll
+E:\UdemyPlaywright\playwright-dotnet-xunit-master\EaApplicationTest\obj\Debug\net10.0\EaApplicationTest.sourcelink.json
