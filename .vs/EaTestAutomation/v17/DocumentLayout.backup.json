@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaapplicationtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|solutionrelative:eaapplicationtest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaframework\\driver\\playwrightdriverinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|solutionrelative:eaframework\\driver\\playwrightdriverinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaframework\\driver\\playwrightdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|solutionrelative:eaframework\\driver\\playwrightdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaframework\\driver\\iplaywrightdriverinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D28F18-FE9C-45D1-BEE0-F488A06AEEE8}|EaFramework\\EaFramework.csproj|solutionrelative:eaframework\\driver\\iplaywrightdriverinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaapplicationtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|solutionrelative:eaapplicationtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|e:\\udemyplaywright\\playwright-dotnet-xunit-master\\eaapplicationtest\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67D0F271-719C-487E-AD05-8EFA0FE7099D}|EaApplicationTest\\EaApplicationTest.csproj|solutionrelative:eaapplicationtest\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlaywrightDriverInitializer.cs",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\PlaywrightDriverInitializer.cs",
+              "RelativeDocumentMoniker": "EaFramework\\Driver\\PlaywrightDriverInitializer.cs",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\PlaywrightDriverInitializer.cs",
+              "RelativeToolTip": "EaFramework\\Driver\\PlaywrightDriverInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:37:45.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlaywrightDriver.cs",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\PlaywrightDriver.cs",
+              "RelativeDocumentMoniker": "EaFramework\\Driver\\PlaywrightDriver.cs",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\PlaywrightDriver.cs",
+              "RelativeToolTip": "EaFramework\\Driver\\PlaywrightDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:37:42.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPlaywrightDriverInitializer.cs",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\IPlaywrightDriverInitializer.cs",
+              "RelativeDocumentMoniker": "EaFramework\\Driver\\IPlaywrightDriverInitializer.cs",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaFramework\\Driver\\IPlaywrightDriverInitializer.cs",
+              "RelativeToolTip": "EaFramework\\Driver\\IPlaywrightDriverInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:37:37.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\appsettings.json",
+              "RelativeDocumentMoniker": "EaApplicationTest\\appsettings.json",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\appsettings.json",
+              "RelativeToolTip": "EaApplicationTest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-23T14:26:58.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EaApplicationTest\\Models\\Employee.cs",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\Models\\Employee.cs",
+              "RelativeToolTip": "EaApplicationTest\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T14:43:48.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EaApplicationTest\\UnitTest1.cs",
+              "ToolTip": "E:\\UdemyPlaywright\\playwright-dotnet-xunit-master\\EaApplicationTest\\UnitTest1.cs",
+              "RelativeToolTip": "EaApplicationTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T09:52:41.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
