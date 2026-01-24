@@ -1,4 +1,4 @@
-﻿using EaFramework.Config;
+using EaFramework.Config;
 using Microsoft.Playwright;
 
 namespace EaFramework.Driver;
@@ -10,8 +10,17 @@ public class PlaywrightDriverInitializer : IPlaywrightDriverInitializer
 
     public async Task<IBrowser> GetChromeDriverAsync(TestSettings testSettings)
     {
-        var options = GetParameters(testSettings.Args, testSettings.Timeout, testSettings.Headless,
+        bool headless = Environment.GetEnvironmentVariable("CI") == "true";
+        if (headless)
+        {
+            var optionsCI = GetParameters(testSettings.Args, testSettings.Timeout, testSettings.Headless,
             testSettings.SlowMo);
+            optionsCI.Channel = "chrome";
+            optionsCI.Headless = true;
+            return await GetBrowserAsync(DriverType.Chrome, optionsCI);
+        }
+        var options = GetParameters(testSettings.Args, testSettings.Timeout, testSettings.Headless,
+                testSettings.SlowMo);
         options.Channel = "chrome";
 
         return await GetBrowserAsync(DriverType.Chrome, options);
